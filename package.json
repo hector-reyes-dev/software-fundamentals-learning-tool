@@ -1,0 +1,14 @@
+{
+  "name": "software-fundamentals",
+  "version": "1.0.0",
+  "description": "Conceptos diarios de ingeniería de software",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "create-concept": "node scripts/createConcept.js",
+    "run-concept": "node index.js"
+  },
+  "keywords": ["software-engineering", "learning", "javascript"],
+  "author": "Héctor Reyes",
+  "license": "MIT"
+}
