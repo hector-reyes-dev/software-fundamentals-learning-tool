@@ -79,6 +79,7 @@ Cada concepto incluye:
 
 ### ✅ Automatización
 - Scripts para crear y ejecutar conceptos
+- Conversión automática de nombres a kebab-case
 - Templates predefinidos para mantener consistencia
 - Sistema de menús interactivo
 
@@ -99,8 +100,9 @@ Cada concepto incluye:
 ### Para Agregar un Nuevo Concepto:
 1. Ejecuta `npm run create-concept`
 2. Sigue las instrucciones interactivas
-3. Edita los archivos generados según tus necesidades
-4. Prueba el concepto con `npm start [nombre-concepto]`
+3. El sistema automáticamente convertirá el nombre a kebab-case (ej: "Complejidad Algorítmica" → "complejidad-algoritmica")
+4. Edita los archivos generados según tus necesidades
+5. Prueba el concepto con `npm start [nombre-concepto]`
 
 ## 🎓 Enfoque Pedagógico
 

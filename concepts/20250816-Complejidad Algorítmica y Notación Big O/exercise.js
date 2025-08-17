@@ -1,34 +1,25 @@
-/**
- * Ejercicio: Complejidad Algorítmica y Notación Big O
- * Fecha: 2025-08-16
- * 
- * Instrucciones:
- * 1. Completa las funciones marcadas con TODO
- * 2. Ejecuta el archivo para ver los resultados
- * 3. Experimenta con diferentes casos de prueba
- */
+const miArray = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 
-console.log('🎯 Ejercicio: Complejidad Algorítmica y Notación Big O');
-console.log('─'.repeat(30));
-
-// TODO: Implementa tu ejercicio aquí
-function ejemploComplejidad Algorítmica y Notación Big O() {
-  console.log('Implementa tu ejercicio de Complejidad Algorítmica y Notación Big O aquí');
-  
-  // Ejemplo de implementación
-  const resultado = 'Resultado del ejercicio';
-  console.log('✅ Resultado:', resultado);
-  
-  return resultado;
+// Función 1: Analiza esta función
+function obtenerPrimerElemento(arr) {
+  return arr[0];
 }
 
-// Ejecutar el ejercicio
-ejemploComplejidad Algorítmica y Notación Big O();
+// Función 2: Analiza esta función
+function encontrarNumero(arr, numero) {
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i] === numero) {
+      return true;
+    }
+  }
+  return false;
+}
 
-// TODO: Agrega casos de prueba adicionales
-console.log('
-🧪 Casos de prueba:');
-console.log('Agrega tus propios casos de prueba aquí');
-
-console.log('
-✨ ¡Ejercicio completado!');
+// Función 3: Analiza esta función
+function imprimirPares(arr) {
+  for (let i = 0; i < arr.length; i++) {
+    for (let j = 0; j < arr.length; j++) {
+      console.log(arr[i], arr[j]);
+    }
+  }
+}

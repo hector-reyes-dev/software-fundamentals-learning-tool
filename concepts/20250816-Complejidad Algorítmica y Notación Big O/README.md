@@ -46,5 +46,3 @@ function imprimirPares(arr) {
   }
 }
 ```
-
-http://googleusercontent.com/youtube_content/0

@@ -1,0 +1,2 @@
+- [x] Adaptar la estructura de crear concepto.
+- [x] La creación del concepto debe ser en kebab case.
